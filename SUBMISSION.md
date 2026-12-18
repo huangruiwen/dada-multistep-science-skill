@@ -76,5 +76,8 @@ Shapiro-Wilk；n<8 时工具显式告警并优先非参数检验。
   溯源完整；生成 7 张带选图理由的 SVG。所有脚本通过 `py_compile`。
 
 **对照结果说明**：正式的三案例 × 三重复对照与评分由平台/白板提供，本
-提交不提供、也不编造隐藏测试、白板或分数。 GitHub 附加分状态见
-`GITHUB_URL.txt`。
+提交不提供、也不编造隐藏测试、白板或分数。
+
+**GitHub 公开作品**：https://github.com/huangruiwen/dada-multistep-science-skill
+（根目录含 SKILL.md 及全部脚本/参考文档；已用未登录方式验证可访问，
+链接同时写在 `GITHUB_URL.txt` 第一行）。
